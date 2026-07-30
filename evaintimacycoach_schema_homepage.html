@@ -1,0 +1,214 @@
+<!-- ============================================ -->
+<!-- УЛУЧШЕННАЯ SCHEMA.ORG РАЗМЕТКА              -->
+<!-- Для вставки в <head> главной страницы        -->
+<!-- ============================================ -->
+
+<!-- 1. PERSON (автор/специалист) -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "@id": "https://evaintimacycoach.com/#person",
+  "name": "Ева",
+  "givenName": "Ева",
+  "jobTitle": "Практикующий психолог, сексолог, love coach",
+  "description": "Практикующий психолог и сексолог. Помогаю построить гармоничные отношения с собой, партнёром и своей сексуальностью.",
+  "url": "https://evaintimacycoach.com/",
+  "image": {
+    "@type": "ImageObject",
+    "url": "https://evaintimacycoach.com/images/eva-photo.jpg",
+    "width": 800,
+    "height": 800
+  },
+  "sameAs": [
+    "https://t.me/eva.love.coach",
+    "https://instagram.com/eva.love.coach"
+  ],
+  "knowsAbout": [
+    "Психология отношений",
+    "Сексология",
+    "Love Coaching",
+    "Тревожность в отношениях",
+    "Самооценка",
+    "Интимная близость",
+    "Семейная психология"
+  ],
+  "hasCredential": [
+    {
+      "@type": "EducationalOccupationalCredential",
+      "credentialCategory": "Diploma",
+      "name": "Диплом психолога",
+      "recognizedBy": {
+        "@type": "Organization",
+        "name": "[НАЗВАНИЕ УНИВЕРСИТЕТА]"
+      }
+    },
+    {
+      "@type": "EducationalOccupationalCredential",
+      "credentialCategory": "Certificate",
+      "name": "Сертификат сексолога",
+      "recognizedBy": {
+        "@type": "Organization",
+        "name": "[НАЗВАНИЕ ШКОЛЫ]"
+      }
+    }
+  ],
+  "worksFor": {
+    "@type": "Organization",
+    "name": "Ева — Психолог и сексолог",
+    "url": "https://evaintimacycoach.com/"
+  },
+  "address": {
+    "@type": "PostalAddress",
+    "addressCountry": "RU",
+    "addressLocality": "Москва"
+  }
+}
+</script>
+
+<!-- 2. ORGANIZATION (компания/бренд) -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": ["Organization", "LocalBusiness"],
+  "@id": "https://evaintimacycoach.com/#organization",
+  "name": "Ева — Психолог и сексолог",
+  "alternateName": "Eva Intimacy Coach",
+  "url": "https://evaintimacycoach.com/",
+  "logo": {
+    "@type": "ImageObject",
+    "url": "https://evaintimacycoach.com/images/logo.png",
+    "width": 512,
+    "height": 512
+  },
+  "image": "https://evaintimacycoach.com/images/eva-photo.jpg",
+  "description": "Онлайн-консультации психолога-сексолога. Помогаю в вопросах отношений, близости, тревожности и самооценки.",
+  "founder": {
+    "@id": "https://evaintimacycoach.com/#person"
+  },
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "+7-XXX-XXX-XX-XX",
+    "contactType": "Запись на консультацию",
+    "availableLanguage": ["Russian"]
+  },
+  "sameAs": [
+    "https://t.me/eva.love.coach",
+    "https://instagram.com/eva.love.coach"
+  ],
+  "priceRange": "$$$",
+  "address": {
+    "@type": "PostalAddress",
+    "addressCountry": "RU",
+    "addressLocality": "Москва"
+  }
+}
+</script>
+
+<!-- 3. WEBSITE -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "@id": "https://evaintimacycoach.com/#website",
+  "url": "https://evaintimacycoach.com/",
+  "name": "Ева — Психолог и сексолог",
+  "description": "Онлайн-консультации психолога-сексолога. Помогаю в вопросах отношений, близости, тревожности и самооценки.",
+  "publisher": {
+    "@id": "https://evaintimacycoach.com/#organization"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": {
+      "@type": "EntryPoint",
+      "urlTemplate": "https://evaintimacycoach.com/search?q={search_term_string}"
+    },
+    "query-input": "required name=search_term_string"
+  },
+  "inLanguage": "ru-RU"
+}
+</script>
+
+<!-- 4. WEBPAGE (для главной) -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "@id": "https://evaintimacycoach.com/#webpage",
+  "url": "https://evaintimacycoach.com/",
+  "name": "Ева — Психолог и сексолог. Онлайн-консультации",
+  "description": "Практикующий психолог и сексолог. Помогаю построить гармоничные отношения с собой, партнёром и своей сексуальностью.",
+  "isPartOf": {
+    "@id": "https://evaintimacycoach.com/#website"
+  },
+  "about": {
+    "@id": "https://evaintimacycoach.com/#person"
+  },
+  "primaryImageOfPage": {
+    "@type": "ImageObject",
+    "url": "https://evaintimacycoach.com/images/eva-photo.jpg"
+  },
+  "datePublished": "2026-07-11",
+  "dateModified": "2026-07-29",
+  "breadcrumb": {
+    "@id": "https://evaintimacycoach.com/#breadcrumb"
+  },
+  "inLanguage": "ru-RU"
+}
+</script>
+
+<!-- 5. BREADCRUMB LIST -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "@id": "https://evaintimacycoach.com/#breadcrumb",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Главная",
+      "item": "https://evaintimacycoach.com/"
+    }
+  ]
+}
+</script>
+
+<!-- 6. LOCAL BUSINESS (если есть офлайн-приём) -->
+<!-- Удалить этот блок, если только онлайн-консультации -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "@id": "https://evaintimacycoach.com/#localservice",
+  "name": "Ева — Психолог и сексолог",
+  "image": "https://evaintimacycoach.com/images/eva-photo.jpg",
+  "url": "https://evaintimacycoach.com/",
+  "telephone": "+7-XXX-XXX-XX-XX",
+  "priceRange": "$$$",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "[УЛИЦА, ДОМ]",
+    "addressLocality": "Москва",
+    "postalCode": "[ИНДЕКС]",
+    "addressCountry": "RU"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": "[ШИРОТА]",
+    "longitude": "[ДОЛГОТА]"
+  },
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+      "opens": "10:00",
+      "closes": "21:00"
+    }
+  ],
+  "sameAs": [
+    "https://t.me/eva.love.coach",
+    "https://instagram.com/eva.love.coach"
+  ]
+}
+</script>

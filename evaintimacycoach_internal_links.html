@@ -1,0 +1,305 @@
+<!-- ============================================ -->
+<!-- ХЛЕБНЫЕ КРОШКИ (Breadcrumbs)                 -->
+<!-- Вставить в начало <body> или перед <article> -->
+<!-- ============================================ -->
+
+<!-- HTML + микроразметка для ГЛАВНОЙ -->
+<nav aria-label="breadcrumb" class="breadcrumbs">
+  <ol itemscope itemtype="https://schema.org/BreadcrumbList">
+    <li itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem" class="breadcrumb-item active">
+      <span itemprop="name">Главная</span>
+      <meta itemprop="position" content="1" />
+    </li>
+  </ol>
+</nav>
+
+<!-- HTML + микроразметка для БЛОГА -->
+<nav aria-label="breadcrumb" class="breadcrumbs">
+  <ol itemscope itemtype="https://schema.org/BreadcrumbList">
+    <li itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
+      <a itemprop="item" href="/"><span itemprop="name">Главная</span></a>
+      <meta itemprop="position" content="1" />
+    </li>
+    <li itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem" class="breadcrumb-item active">
+      <span itemprop="name">Блог</span>
+      <meta itemprop="item" content="https://evaintimacycoach.com/blog.html" />
+      <meta itemprop="position" content="2" />
+    </li>
+  </ol>
+</nav>
+
+<!-- HTML + микроразметка для СТАТЕЙ БЛОГА -->
+<nav aria-label="breadcrumb" class="breadcrumbs">
+  <ol itemscope itemtype="https://schema.org/BreadcrumbList">
+    <li itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
+      <a itemprop="item" href="/"><span itemprop="name">Главная</span></a>
+      <meta itemprop="position" content="1" />
+    </li>
+    <li itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
+      <a itemprop="item" href="/blog.html"><span itemprop="name">Блог</span></a>
+      <meta itemprop="position" content="2" />
+    </li>
+    <li itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem" class="breadcrumb-item active">
+      <span itemprop="name">[Название статьи]</span>
+      <meta itemprop="item" content="https://evaintimacycoach.com/blog/[URL].html" />
+      <meta itemprop="position" content="3" />
+    </li>
+  </ol>
+</nav>
+
+<!-- ============================================ -->
+<!-- CSS для хлебных крошек (минимальный)        -->
+<!-- ============================================ -->
+
+<style>
+.breadcrumbs {
+  padding: 12px 0;
+  font-size: 14px;
+  color: #666;
+}
+.breadcrumbs ol {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.breadcrumbs li:not(:last-child)::after {
+  content: "›";
+  margin-left: 8px;
+  color: #999;
+}
+.breadcrumbs a {
+  color: #666;
+  text-decoration: none;
+}
+.breadcrumbs a:hover {
+  color: #333;
+  text-decoration: underline;
+}
+.breadcrumbs .active {
+  color: #333;
+}
+</style>
+
+
+<!-- ============================================ -->
+<!-- БЛОК "ЧИТАЙТЕ ТАКЖЕ" (в конце каждой статьи) -->
+<!-- ============================================ -->
+
+<div class="article-related">
+  <h3>Читайте также</h3>
+  <ul>
+    <li><a href="/blog/[related-1].html">[Название связанной статьи 1]</a></li>
+    <li><a href="/blog/[related-2].html">[Название связанной статьи 2]</a></li>
+    <li><a href="/blog/[related-3].html">[Название связанной статьи 3]</a></li>
+  </ul>
+</div>
+
+<div class="article-cta">
+  <p>Нужна индивидуальная консультация? <a href="/seksolog-online.html">Запишитесь на приём →</a></p>
+</div>
+
+<style>
+.article-related {
+  margin-top: 40px;
+  padding: 24px;
+  background: #f8f8f8;
+  border-radius: 8px;
+}
+.article-related h3 {
+  margin-top: 0;
+  font-size: 18px;
+}
+.article-related ul {
+  margin: 0;
+  padding-left: 20px;
+}
+.article-related li {
+  margin-bottom: 8px;
+}
+.article-related a {
+  color: #333;
+  text-decoration: underline;
+}
+.article-cta {
+  margin-top: 24px;
+  padding: 20px;
+  background: #fff3e0;
+  border-radius: 8px;
+  text-align: center;
+}
+.article-cta p {
+  margin: 0;
+  font-size: 16px;
+}
+.article-cta a {
+  color: #e65100;
+  font-weight: 600;
+  text-decoration: none;
+}
+.article-cta a:hover {
+  text-decoration: underline;
+}
+</style>
+
+
+<!-- ============================================ -->
+<!-- КАРТА ВНУТРЕННЕЙ ПЕРЕЛИНКОВКИ               -->
+<!-- Какие статьи на какие ссылать               -->
+<!-- ============================================ -->
+
+<!--
+
+СТАТЬЯ: trevozhnost-v-otnosheniyah.html
+→ samootsenka-i-otnosheniya.html (самооценка и тревожность связаны)
+→ strah-blizosti.html (тревожность часто связана со страхом близости)
+→ emocionalnoe-vygoranie.html (тревожность ведёт к выгоранию)
+
+СТАТЬЯ: samootsenka-i-otnosheniya.html
+→ trevozhnost-v-otnosheniyah.html (низкая самооценка = тревожность)
+→ emocionalnoe-vygoranie.html
+→ lichnye-granicy.html (самооценка и границы связаны)
+
+СТАТЬЯ: vernut-blizost.html
+→ emocionalnaya-blizost.html (виды близости)
+→ otnosheniya-na-rasstoyanii.html (близость на расстоянии)
+→ brak-bez-seksa.html (близость и секс)
+
+СТАТЬЯ: lichnye-granicy.html
+→ toksichnye-otnosheniya.html (нарушение границ = токсичность)
+→ gazlayting.html (манипуляции и границы)
+→ sozavisimye-otnosheniya.html
+
+СТАТЬЯ: seksualnoe-zdorove.html
+→ muzhskie-strahi-v-posteli.html
+→ zhenskoe-libido.html
+→ klimaks-i-intim.html
+
+СТАТЬЯ: toksichnye-otnosheniya.html
+→ lichnye-granicy.html
+→ gazlayting.html
+→ sozavisimye-otnosheniya.html
+
+СТАТЬЯ: emocionalnoe-vygoranie.html
+→ trevozhnost-v-otnosheniyah.html
+→ samootsenka-i-otnosheniya.html
+→ emocionalnaya-blizost.html
+
+СТАТЬЯ: perezhit-izmenu.html
+→ revnost-v-otnosheniyah.html
+→ vernut-blizost.html
+→ novye-otnosheniya-posle-razvoda.html
+
+СТАТЬЯ: revnost-v-otnosheniyah.html
+→ perezhit-izmenu.html
+→ trevozhnost-v-otnosheniyah.html
+→ doverye-v-otnosheniyah.html
+
+СТАТЬЯ: muzh-ne-hochet.html
+→ zhena-ne-hochet-blizosti.html
+→ raznoe-libido.html
+→ seks-posle-pereryva.html
+
+СТАТЬЯ: zhena-ne-hochet-blizosti.html
+→ muzh-ne-hochet.html
+→ raznoe-libido.html
+→ blizost-posle-rodov.html
+
+СТАТЬЯ: brak-bez-seksa.html
+→ muzh-ne-hochet.html
+→ zhena-ne-hochet-blizosti.html
+→ raznoe-libido.html
+
+СТАТЬЯ: raznoe-libido.html
+→ muzh-ne-hochet.html
+→ zhena-ne-hochet-blizosti.html
+→ zhenskoe-libido.html
+
+СТАТЬЯ: blizost-posle-rodov.html
+→ vernut-blizost.html
+→ zhena-ne-hochet-blizosti.html
+→ emocionalnaya-blizost.html
+
+СТАТЬЯ: otnosheniya-na-rasstoyanii.html
+→ vernut-blizost.html
+→ emocionalnaya-blizost.html
+→ doverye-v-otnosheniyah.html
+
+СТАТЬЯ: kak-govorit-o-sekse.html
+→ seksualnoe-zdorove.html
+→ muzhskie-strahi-v-posteli.html
+→ zhenskoe-libido.html
+
+СТАТЬЯ: strah-blizosti.html
+→ trevozhnost-v-otnosheniyah.html
+→ emocionalnaya-blizost.html
+→ lichnye-granicy.html
+
+СТАТЬЯ: emocionalnaya-blizost.html
+→ vernut-blizost.html
+→ strah-blizosti.html
+→ lichnye-granicy.html
+
+СТАТЬЯ: gazlayting.html
+→ toksichnye-otnosheniya.html
+→ lichnye-granicy.html
+→ samootsenka-i-otnosheniya.html
+
+СТАТЬЯ: sozavisimye-otnosheniya.html
+→ toksichnye-otnosheniya.html
+→ lichnye-granicy.html
+→ samootsenka-i-otnosheniya.html
+
+СТАТЬЯ: zhenskoe-libido.html
+→ seksualnoe-zdorove.html
+→ raznoe-libido.html
+→ klimaks-i-intim.html
+
+СТАТЬЯ: muzhskie-strahi-v-posteli.html
+→ seksualnoe-zdorove.html
+→ muzh-ne-hochet.html
+→ kak-govorit-o-sekse.html
+
+СТАТЬЯ: novye-otnosheniya-posle-razvoda.html
+→ perezhit-izmenu.html
+→ samootsenka-i-otnosheniya.html
+→ strah-blizosti.html
+
+СТАТЬЯ: klimaks-i-intim.html
+→ zhenskoe-libido.html
+→ seksualnoe-zdorove.html
+→ blizost-posle-rodov.html
+
+СТАТЬЯ: chem-seksolog-otlichaetsya-ot-psihologa.html
+→ kak-vybrat-seksologa.html
+→ kak-prohodit-konsultaciya-seksologa.html
+→ seksualnoe-zdorove.html
+
+СТАТЬЯ: kak-prohodit-konsultaciya-seksologa.html
+→ chem-seksolog-otlichaetsya-ot-psihologa.html
+→ skolko-stoit-konsultaciya-seksologa.html
+→ seksolog-online.html (ГЛАВНАЯ КОНВЕРСИЯ)
+
+СТАТЬЯ: kak-vybrat-seksologa.html
+→ chem-seksolog-otlichaetsya-ot-psihologa.html
+→ kak-prohodit-konsultaciya-seksologa.html
+→ seksolog-online.html (ГЛАВНАЯ КОНВЕРСИЯ)
+
+СТАТЬЯ: yazyki-lyubvi.html
+→ emocionalnaya-blizost.html
+→ vernut-blizost.html
+→ otnosheniya-na-rasstoyanii.html
+
+СТАТЬЯ: seks-posle-pereryva.html
+→ muzh-ne-hochet.html
+→ zhena-ne-hochet-blizosti.html
+→ raznoe-libido.html
+
+СТАТЬЯ: skolko-stoit-konsultaciya-seksologa.html
+→ kak-prohodit-konsultaciya-seksologa.html
+→ seksolog-online.html (ГЛАВНАЯ КОНВЕРСИЯ)
+→ dlya-par.html
+
+-->
